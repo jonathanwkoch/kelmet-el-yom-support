@@ -8,14 +8,13 @@
 Widgets refresh on a system budget shortly after midnight. Opening the app
 forces a fresh fetch and updates the shared cache the widget reads.
 
-**The pronunciation sounds formal / not quite Lebanese.**
-The app uses the system Arabic voice, which speaks Modern Standard Arabic.
-It reads the script correctly, but details like the Beirut glottal-stop ق
-are approximated. The Arabizi line under each word shows the authentic
-Lebanese pronunciation; recorded native audio is on the roadmap.
+**A word's audio doesn't sound right.**
+The audio is made with Lebanese-accent text-to-speech voices, respelled so
+they follow Lebanese pronunciation rather than formal Arabic. If a word
+still sounds off, email which one and how you'd say it.
 
 **Can I change the difficulty?**
-Yes — the Beginner / Intermediate / Advanced toggle on the home screen sets
+Yes — the Beginner / Intermediate / Advanced picker at the top of L-Yom sets
 your daily track. Each track has its own word each day, and the widget
 follows the track you pick.
 
